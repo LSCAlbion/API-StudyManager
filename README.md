@@ -33,7 +33,9 @@ app/
  ├ utils/          # Funções utilitárias (Padronização JSON)
  └ main.py         # Arquivo de inicialização do FastAPI
 
- 🧪 Como Testar (Passo a Passo Simples)
+ ---
+ 
+ ## 🧪 Como Testar
 Ligue a API:
 No terminal, digite: uvicorn app.main:app --reload
 
