@@ -32,3 +32,20 @@ app/
  ├ infrastructure/ # Configurações de banco e conexão
  ├ utils/          # Funções utilitárias (Padronização JSON)
  └ main.py         # Arquivo de inicialização do FastAPI
+
+ 🧪 Como Testar (Passo a Passo Simples)
+Ligue a API:
+No terminal, digite: uvicorn app.main:app --reload
+
+Abra o Painel:
+Acesse no navegador: http://127.0.0.1:8000/docs
+
+Siga a ordem de testes:
+
+1º - Criar Usuário: Vá em POST /users, clique em Try it out, coloque um nome e e-mail e clique em Execute.
+
+2º - Criar Curso: Vá em POST /courses, clique em Try it out, preencha os dados do curso e clique em Execute.
+
+3º - Matricular: Vá em POST /enrollments, coloque o user_id: 1 e course_id: 1 e clique em Execute.
+
+4º - Ver Resultado: Vá em GET /users/{id}/courses, coloque o id: 1 e clique em Execute. Você verá o usuário e seus cursos matriculados.
